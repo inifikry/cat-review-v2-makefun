@@ -4,19 +4,21 @@
 
 # Your Cat's One-Line Review of Your Life Choices
 
-A tiny deterministic Python program that writes one line — the review a cat
-would write about its human's life choices — to `/output/entry.txt`.
+What would your cat say about your life choices, if it could write?
+This program answers with a single line, written to `/output/entry.txt`.
 
-## Run
+## How to run
 
 ```sh
 python3 main.py
 ```
 
-## Output
+## What it writes
 
-One line, 116 characters, in the cat's own voice:
+One line, 116 characters:
 
 > Five stars for the warm lap; one star for the human, who works all day to buy the food I refuse, then calls it love.
 
-No network, no input files, no randomness: every run writes the same line.
+The program is deterministic: it reads nothing, fetches nothing,
+and writes the same line every time it runs. Run it twice and
+diff the outputs: they match, character for character.
